@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Organization | Anubhava Sevā Setu</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Anubhava Sevā Setu</h1>
+    <nav><a href="index.html">← Home</a></nav>
+  </header>
+
+  <main class="page">
+    <h2><i data-lucide="house" class="inline-icon"></i> Register your Old Age Home</h2>
+
+    <form id="org-form" class="vol-form">
+      <h3>About your home</h3>
+      <input type="text" id="org-name" placeholder="Name of the home / organization" required>
+      <input type="text" id="org-contact" placeholder="Contact person name" required>
+      <input type="tel" id="org-phone" placeholder="Contact phone number" required>
+      <input type="number" id="org-residents" placeholder="Number of residents" min="1" required>
+
+      <h3>Where is your home?</h3>
+      <select id="org-district" required></select>
+      <select id="org-taluk" required></select>
+      <select id="org-area" required></select>
+
+      <h3>Pin your exact location</h3>
+      <p class="hint">Click on the map to drop a pin. You can drag the pin to adjust it.</p>
+<button type="button" id="locate-btn"><i data-lucide="locate-fixed" class="inline-icon"></i> Use my current location</button>
+      <div id="org-map"></div>
+      <p id="pin-status" class="hint">No location pinned yet</p>
+
+      <h3>What are you looking for?</h3>
+      <p class="hint">Tick everything that applies</p>
+
+      <div id="needs-options" class="needs-grid"></div>
+
+      <label class="need-item other-item">
+        <input type="checkbox" id="need-other">
+        <span>My requirement is not shown here</span>
+      </label>
+
+      <textarea id="other-text" class="hidden" placeholder="Tell us what you are looking for"></textarea>
+
+      <button type="submit">Register my home</button>
+    </form>
+
+    <p id="org-message"></p>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="locations.js"></script>
+  <script src="organization.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+  <script>lucide.createIcons();</script>
+</body>
+</html>

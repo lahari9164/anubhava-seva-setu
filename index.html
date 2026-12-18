@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anubhava Sevā Setu</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="extras.css">
+    <link rel="stylesheet" href="hooks.css">
+</head>
+<body>
+
+  <div id="loader">
+    <div class="loader-center">
+      <i data-lucide="flame" class="loader-flame"></i>
+      <h2>Anubhava Sevā Setu</h2>
+      <p>Bridging hearts across generations</p>
+    </div>
+  </div>
+
+  <section class="hero">
+    <i data-lucide="heart-handshake" class="hero-icon"></i>
+    <h1>Anubhava Sevā Setu</h1>
+    <p class="tagline">Every elder has a story. Be the one who listens.</p>
+    <a href="#choose" class="scroll-hint">Scroll down ↓</a>
+  </section>
+    <section class="hooks">
+
+    <div class="hook-block">
+      <h2>Build the Bridge</h2>
+      <p class="hook-sub">Keep scrolling. Every plank is a visit that connects a volunteer to a home.</p>
+
+      <div class="bridge-wrap">
+        <div class="pillar-col">
+          <div class="pillar"><i data-lucide="hand-heart"></i></div>
+          <span>Volunteers</span>
+        </div>
+
+        <div class="bridge" id="bridge"></div>
+
+        <div class="pillar-col">
+          <div class="pillar"><i data-lucide="house"></i></div>
+          <span>Homes</span>
+        </div>
+      </div>
+
+      <p id="bridge-text" class="bridge-text"></p>
+    </div>
+
+    <div class="hook-row">
+
+      <div class="hook-card">
+        <h3>Send some kindness</h3>
+        <p>Tap the heart. Every tap sends a little warmth.</p>
+        <button id="heart-btn" aria-label="Send a heart">
+          <svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path>
+          </svg>
+        </button>
+        <span id="heart-count">0</span>
+        <p>hearts sent from this device</p>
+        <p id="heart-msg"></p>
+      </div>
+
+      <div class="hook-card">
+        <h3>Words from the heart</h3>
+        <p>Tap the card to reveal a thought.</p>
+        <div class="flip" id="wisdom-card" role="button" tabindex="0">
+          <div class="flip-inner">
+            <div class="flip-face flip-front">
+              <i data-lucide="sparkles"></i>
+              <strong>Tap to reveal</strong>
+            </div>
+            <div class="flip-face flip-back">
+              <p id="wisdom-text"></p>
+              <span class="flip-tip">Tap to flip back</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section id="choose" class="choose">
+    <h2>How would you like to join us?</h2>
+    <div class="choice-row">
+
+      <a href="volunteer.html" class="choice-card">
+        <span class="choice-icon"><i data-lucide="hand-heart"></i></span>
+        <h3>Sign up as a Volunteer</h3>
+        <p>Spend time with elders, as an individual or with a group.</p>
+      </a>
+
+      <a href="organization.html" class="choice-card">
+        <span class="choice-icon"><i data-lucide="house"></i></span>
+        <h3>Sign up as an Organization</h3>
+        <p>Register your old age home and tell us what help you need.</p>
+      </a>
+
+      <a href="map.html" class="choice-card">
+        <span class="choice-icon"><i data-lucide="map-pinned"></i></span>
+        <h3>View Homes on Map</h3>
+        <p>See where old age homes are and get directions.</p>
+      </a>
+
+    </div>
+  </section>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="home.js"></script>
+   <script src="hooks.js"></script>
+</body>
+</html>

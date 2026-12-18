@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anubhava Sevā Setu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Anubhava Sevā Setu</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#homes">Old Age Homes</a>
+      <a href="#volunteer">Volunteer</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home">
+      <h2>Bridge the gap between generations 💛</h2>
+      <p>Find an old age home near you and spend time, share stories, and spread joy.</p>
+            <div id="stats"></div>
+            <h3>Upcoming Visits</h3>
+      <div id="bookings-list"></div>
+    </section>
+        <section id="homes">
+      <h2>Old Age Homes</h2>
+      <div id="homes-list"></div>
+            <h3>Register your Old Age Home</h3>
+      <form id="home-form">
+        <input type="text" id="h-name" placeholder="Home name" required>
+        <input type="text" id="h-area" placeholder="Area / locality" required>
+        <input type="text" id="h-needs" placeholder="What help do you need?" required>
+        <button type="submit">Add my home</button>
+      </form>
+      <p id="home-message"></p>
+    </section>
+        <section id="volunteer">
+      <h2>Become a Volunteer</h2>
+      <form id="volunteer-form">
+        <input type="text" id="v-name" placeholder="Your name" required>
+        <input type="tel" id="v-phone" placeholder="Phone number" required>
+        <select id="v-home" required>
+          <option value="">Select an old age home</option>
+        </select>
+        <input type="date" id="v-date" required>
+        <button type="submit">Book my visit</button>
+      </form>
+      <p id="form-message"></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

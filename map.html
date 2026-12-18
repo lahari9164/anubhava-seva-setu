@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Find a Home | Anubhava Sevā Setu</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Anubhava Sevā Setu</h1>
+    <nav>
+      <a href="index.html">← Home</a>
+      <a href="volunteer.html">Volunteer</a>
+    </nav>
+  </header>
+
+  <main class="page">
+  <h2><i data-lucide="map-pin" class="inline-icon"></i> Old Age Homes Near You</h2>
+    <p id="map-count" class="hint"></p>
+    <div id="all-homes-map"></div>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="seed-data.js"></script>
+  <script src="map.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+  <script>lucide.createIcons();</script>
+</body>
+</html>

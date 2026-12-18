@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Volunteer | Anubhava Sevā Setu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Anubhava Sevā Setu</h1>
+        <nav>
+      <a href="index.html">← Home</a>
+      <a href="map.html">View map</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <h2>Volunteer with us </h2>
+
+    <!-- Choose type -->
+    <div id="type-choice" class="choice-row">
+      <button class="choice-card" id="pick-individual">
+        <span class="choice-icon"><i data-lucide="user"></i></span>
+        <h3>As an Individual</h3>
+        <p>Just you</p>
+      </button>
+      <button class="choice-card" id="pick-group">
+        <span class="choice-icon"><i data-lucide="users"></i></span>
+        <h3>As a Group</h3>
+        <p>You and your friends, class or team</p>
+      </button>
+    </div>
+
+    <!-- Individual form -->
+    <form id="individual-form" class="vol-form hidden">
+      <h3>Your details</h3>
+      <input type="text" id="ind-name" placeholder="Full name" required>
+      <input type="tel" id="ind-phone" placeholder="Phone number" required>
+      <input type="number" id="ind-age" placeholder="Age" min="16" max="90" required>
+            <h3>Where do you want to volunteer?</h3>
+      <select id="ind-district" required></select>
+      <select id="ind-taluk" required></select>
+      <select id="ind-area" required></select>
+      <select id="ind-home" required></select>
+      <p id="ind-home-note" class="hint"></p>
+
+      <label>For how many days will you volunteer? (max 7)</label>
+      <select id="ind-days" class="days-select" required></select>
+
+      <button type="submit">Submit</button>
+      <button type="button" class="back-btn">← Go back</button>
+    </form>
+
+    <!-- Group form -->
+    <form id="group-form" class="vol-form hidden">
+      <h3>Your group</h3>
+
+      <div id="group-step1">
+        <label>How many people are in your group? (2 to 20)</label>
+        <input type="number" id="group-count" min="2" max="20" placeholder="Number of people">
+        <button type="button" id="group-continue">Continue</button>
+      </div>
+
+      <div id="group-people" class="hidden"></div>
+
+      <div id="group-step2" class="hidden">
+                <h3>Where do you want to volunteer?</h3>
+        <select id="g-district" required></select>
+        <select id="g-taluk" required></select>
+        <select id="g-area" required></select>
+        <select id="g-home" required></select>
+        <p id="g-home-note" class="hint"></p>
+        <label>For how many days will your group volunteer? (max 7)</label>
+        <select id="group-days" class="days-select"></select>
+        <button type="submit">Submit</button>
+      </div>
+
+      <button type="button" class="back-btn">← Go back</button>
+    </form>
+
+    <p id="vol-message"></p>
+  </main>
+
+    <script src="locations.js"></script>
+  <script src="volunteer.js"></script>
+    <script src="locations.js"></script>
+  <script src="seed-data.js"></script>
+  <script src="volunteer.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+  <script>lucide.createIcons();</script>
+</body>
+</html>

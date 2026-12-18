@@ -1,0 +1,346 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap');
+
+:root {
+  --maroon: #7B1E3A;
+  --maroon-dark: #5A1229;
+  --gold: #E8B04A;
+  --saffron: #F28C28;
+  --ivory: #FFF6E5;
+  --ink: #3A1F1F;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  background-color: var(--ivory);
+  background-image: radial-gradient(circle, rgba(232, 176, 74, 0.18) 1.5px, transparent 2px);
+  background-size: 28px 28px;
+  color: var(--ink);
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* ---------- Header ---------- */
+header {
+  background-color: var(--maroon);
+  color: var(--ivory);
+  padding: 16px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 5px solid var(--gold);
+}
+
+header h1 {
+  color: var(--gold);
+  font-size: 1.6rem;
+}
+
+nav a {
+  color: var(--ivory);
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+/* ---------- Hero (home page) ---------- */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  color: var(--ivory);
+  background-color: var(--maroon);
+  background-image:
+    radial-gradient(circle, rgba(232, 176, 74, 0.25) 2px, transparent 3px),
+    linear-gradient(160deg, var(--maroon), var(--maroon-dark));
+  background-size: 36px 36px, 100% 100%;
+  border-bottom: 8px solid var(--gold);
+}
+
+.hero h1 {
+  font-size: 3.4rem;
+  color: var(--gold);
+  margin-bottom: 15px;
+}
+
+.tagline {
+  font-size: 1.25rem;
+  max-width: 520px;
+}
+
+.scroll-hint {
+  margin-top: 50px;
+  color: var(--gold);
+  text-decoration: none;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* ---------- Choice cards ---------- */
+.choose {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.choose h2 {
+  color: var(--maroon);
+  font-size: 2.1rem;
+  margin-bottom: 30px;
+}
+
+.choice-row {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.choice-card {
+  background: white;
+  width: 280px;
+  padding: 30px 20px;
+  border-radius: 16px;
+  border: 2px solid var(--gold);
+  box-shadow: 0 4px 12px rgba(123, 30, 58, 0.15);
+  text-decoration: none;
+  color: var(--ink);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.choice-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(123, 30, 58, 0.25);
+}
+
+button.choice-card {
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.choice-icon {
+  display: inline-flex;
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: var(--maroon);
+  color: var(--gold);
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+}
+
+.choice-icon svg {
+  width: 32px;
+  height: 32px;
+}
+
+.choice-card h3 {
+  color: var(--maroon);
+  margin: 14px 0 8px;
+}
+
+/* ---------- Inner pages ---------- */
+.page {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.page h2 {
+  color: var(--maroon);
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.hint {
+  color: #7a5a4a;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* ---------- Forms ---------- */
+.vol-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 400px;
+  margin: 0 auto;
+  text-align: left;
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  border: 2px solid var(--gold);
+  box-shadow: 0 4px 12px rgba(123, 30, 58, 0.12);
+}
+
+.vol-form h3 {
+  color: var(--maroon);
+  text-align: center;
+  margin-top: 10px;
+}
+
+.vol-form input,
+.vol-form select,
+.vol-form textarea {
+  padding: 10px;
+  border: 1.5px solid #d9c3a0;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+  width: 100%;
+  background: #fffdf8;
+}
+
+.vol-form input:focus,
+.vol-form select:focus,
+.vol-form textarea:focus {
+  outline: none;
+  border-color: var(--saffron);
+}
+
+.vol-form textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.vol-form button {
+  padding: 12px;
+  background-color: var(--maroon);
+  color: var(--gold);
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.vol-form button:hover {
+  background-color: var(--saffron);
+  color: white;
+}
+
+.vol-form .back-btn {
+  background-color: #e8dcc6;
+  color: var(--ink);
+}
+
+#locate-btn {
+  background-color: var(--gold);
+  color: var(--maroon);
+}
+
+#group-people,
+#group-step1,
+#group-step2 {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.person-block {
+  background: var(--ivory);
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #d9c3a0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.person-block h4 {
+  color: var(--maroon);
+}
+
+/* ---------- Needs checkboxes ---------- */
+.needs-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.need-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--ivory);
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #d9c3a0;
+  cursor: pointer;
+}
+
+.need-item input {
+  width: auto;
+}
+
+.other-item {
+  border: 1.5px dashed var(--saffron);
+}
+
+/* ---------- Messages ---------- */
+#vol-message,
+#org-message {
+  margin-top: 20px;
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+#pin-status {
+  font-weight: 500;
+}
+
+/* ---------- Maps ---------- */
+#org-map {
+  height: 320px;
+  width: 100%;
+  border-radius: 12px;
+  border: 2px solid var(--gold);
+}
+
+#all-homes-map {
+  height: 500px;
+  width: 100%;
+  max-width: 900px;
+  margin: 15px auto 0;
+  border-radius: 12px;
+  border: 3px solid var(--gold);
+  box-shadow: 0 4px 12px rgba(123, 30, 58, 0.2);
+}
+
+/* ---------- Small inline icons ---------- */
+.inline-icon {
+  width: 1.1em;
+  height: 1.1em;
+  vertical-align: -0.15em;
+}
+/* END OF FILE */
